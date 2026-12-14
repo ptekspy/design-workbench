@@ -1,0 +1,5829 @@
+{
+  "project": "design-workbench",
+  "priority": 2,
+  "revision": 2,
+  "semantics": {
+    "prerequisites": "hard start prerequisites",
+    "integrationPrerequisites": "additional completion prerequisites",
+    "dependants": "reverse edges for either prerequisite type",
+    "related": "coordination only"
+  },
+  "epics": [
+    {
+      "id": "E1",
+      "title": "Workspace and product foundations",
+      "path": "Plan/E1-Workspace-and-product-foundations/E1.md",
+      "phase": "Architecture and feasibility",
+      "tasks": [
+        "E1-T1",
+        "E1-T2",
+        "E1-T3"
+      ]
+    },
+    {
+      "id": "E2",
+      "title": "Document model and identity",
+      "path": "Plan/E2-Document-model-and-identity/E2.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E2-T1",
+        "E2-T2",
+        "E2-T3",
+        "E2-T4",
+        "E2-T5"
+      ]
+    },
+    {
+      "id": "E3",
+      "title": "Viewport and canvas engine",
+      "path": "Plan/E3-Viewport-and-canvas-engine/E3.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E3-T1",
+        "E3-T2",
+        "E3-T3",
+        "E3-T4",
+        "E3-T5"
+      ]
+    },
+    {
+      "id": "E4",
+      "title": "Vector geometry and drawing",
+      "path": "Plan/E4-Vector-geometry-and-drawing/E4.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E4-T1",
+        "E4-T2",
+        "E4-T3",
+        "E4-T4",
+        "E4-T5",
+        "E4-T6"
+      ]
+    },
+    {
+      "id": "E5",
+      "title": "Typography and text editing",
+      "path": "Plan/E5-Typography-and-text-editing/E5.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E5-T1",
+        "E5-T2",
+        "E5-T3",
+        "E5-T4",
+        "E5-T5"
+      ]
+    },
+    {
+      "id": "E6",
+      "title": "Browser CSS layout and constraints",
+      "path": "Plan/E6-Browser-CSS-layout-and-constraints/E6.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E6-T1",
+        "E6-T2",
+        "E6-T3",
+        "E6-T4"
+      ]
+    },
+    {
+      "id": "E7",
+      "title": "Visual styling and assets",
+      "path": "Plan/E7-Visual-styling-and-assets/E7.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E7-T1",
+        "E7-T2",
+        "E7-T3",
+        "E7-T4",
+        "E7-T5",
+        "E7-T6"
+      ]
+    },
+    {
+      "id": "E8",
+      "title": "Editing interactions and history",
+      "path": "Plan/E8-Editing-interactions-and-history/E8.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E8-T1",
+        "E8-T2",
+        "E8-T3",
+        "E8-T4",
+        "E8-T5"
+      ]
+    },
+    {
+      "id": "E9",
+      "title": "Components and variants",
+      "path": "Plan/E9-Components-and-variants/E9.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E9-T1",
+        "E9-T2",
+        "E9-T3",
+        "E9-T4",
+        "E9-T5"
+      ]
+    },
+    {
+      "id": "E10",
+      "title": "Design system governance",
+      "path": "Plan/E10-Design-system-governance/E10.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E10-T1",
+        "E10-T2",
+        "E10-T3",
+        "E10-T4",
+        "E10-T5"
+      ]
+    },
+    {
+      "id": "E11",
+      "title": "HTML and CSS source ingestion",
+      "path": "Plan/E11-HTML-and-CSS-source-ingestion/E11.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E11-T1",
+        "E11-T2",
+        "E11-T3",
+        "E11-T4",
+        "E11-T5"
+      ]
+    },
+    {
+      "id": "E12",
+      "title": "TypeScript and React code generation",
+      "path": "Plan/E12-TypeScript-and-React-code-generation/E12.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E12-T1",
+        "E12-T2",
+        "E12-T3",
+        "E12-T4",
+        "E12-T5"
+      ]
+    },
+    {
+      "id": "E13",
+      "title": "Bidirectional source reconciliation",
+      "path": "Plan/E13-Bidirectional-source-reconciliation/E13.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E13-T1",
+        "E13-T2",
+        "E13-T3"
+      ]
+    },
+    {
+      "id": "E14",
+      "title": "Prototype interactions and accessibility",
+      "path": "Plan/E14-Prototype-interactions-and-accessibility/E14.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E14-T1",
+        "E14-T2",
+        "E14-T3",
+        "E14-T4",
+        "E14-T5"
+      ]
+    },
+    {
+      "id": "E15",
+      "title": "Local persistence and offline use",
+      "path": "Plan/E15-Local-persistence-and-offline-use/E15.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E15-T1",
+        "E15-T2",
+        "E15-T3",
+        "E15-T4",
+        "E15-T5"
+      ]
+    },
+    {
+      "id": "E16",
+      "title": "Collaboration data model",
+      "path": "Plan/E16-Collaboration-data-model/E16.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E16-T1",
+        "E16-T2",
+        "E16-T3"
+      ]
+    },
+    {
+      "id": "E17",
+      "title": "Realtime collaboration transport",
+      "path": "Plan/E17-Realtime-collaboration-transport/E17.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E17-T1",
+        "E17-T2",
+        "E17-T3",
+        "E17-T4"
+      ]
+    },
+    {
+      "id": "E18",
+      "title": "Organization identity and permissions",
+      "path": "Plan/E18-Organization-identity-and-permissions/E18.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E18-T1",
+        "E18-T2",
+        "E18-T3",
+        "E18-T4",
+        "E18-T5"
+      ]
+    },
+    {
+      "id": "E19",
+      "title": "Branching review and version control",
+      "path": "Plan/E19-Branching-review-and-version-control/E19.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E19-T1",
+        "E19-T2",
+        "E19-T3",
+        "E19-T4"
+      ]
+    },
+    {
+      "id": "E20",
+      "title": "Comments handoff and inspection",
+      "path": "Plan/E20-Comments-handoff-and-inspection/E20.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E20-T1",
+        "E20-T2",
+        "E20-T3",
+        "E20-T4",
+        "E20-T5"
+      ]
+    },
+    {
+      "id": "E21",
+      "title": "Extensibility and plugin boundaries",
+      "path": "Plan/E21-Extensibility-and-plugin-boundaries/E21.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E21-T1",
+        "E21-T2",
+        "E21-T3",
+        "E21-T4"
+      ]
+    },
+    {
+      "id": "E22",
+      "title": "Interchange and migration",
+      "path": "Plan/E22-Interchange-and-migration/E22.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E22-T1",
+        "E22-T2",
+        "E22-T3",
+        "E22-T4"
+      ]
+    },
+    {
+      "id": "E23",
+      "title": "Performance and large documents",
+      "path": "Plan/E23-Performance-and-large-documents/E23.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E23-T1",
+        "E23-T2",
+        "E23-T3",
+        "E23-T4"
+      ]
+    },
+    {
+      "id": "E24",
+      "title": "Security privacy and accessibility qualification",
+      "path": "Plan/E24-Security-privacy-and-accessibility-qualification/E24.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5"
+      ]
+    },
+    {
+      "id": "E25",
+      "title": "Source-first architecture feasibility",
+      "path": "Plan/E25-Source-first-architecture-feasibility/E25.md",
+      "phase": "Architecture and feasibility",
+      "tasks": [
+        "E25-T1",
+        "E25-T2",
+        "E25-T3",
+        "E25-T4",
+        "E25-T5",
+        "E25-T6",
+        "E25-T7",
+        "E25-T8",
+        "E25-T9"
+      ]
+    },
+    {
+      "id": "E26",
+      "title": "Browser-native layout and semantic editing",
+      "path": "Plan/E26-Browser-native-layout-and-semantic-editing/E26.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8"
+      ]
+    },
+    {
+      "id": "E27",
+      "title": "Component source library integration",
+      "path": "Plan/E27-Component-source-library-integration/E27.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E27-T9",
+        "E27-T10"
+      ]
+    },
+    {
+      "id": "E28",
+      "title": "Collaboration and source reconciliation",
+      "path": "Plan/E28-Collaboration-and-source-reconciliation/E28.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8"
+      ]
+    },
+    {
+      "id": "E29",
+      "title": "Design systems and fully open extensions",
+      "path": "Plan/E29-Design-systems-and-fully-open-extensions/E29.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E29-T6",
+        "E29-T7"
+      ]
+    },
+    {
+      "id": "E30",
+      "title": "Interchange fidelity and CPU qualification",
+      "path": "Plan/E30-Interchange-fidelity-and-CPU-qualification/E30.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E30-T1",
+        "E30-T2",
+        "E30-T3",
+        "E30-T4",
+        "E30-T5",
+        "E30-T6",
+        "E30-T7"
+      ]
+    },
+    {
+      "id": "E31",
+      "title": "Production-ready local release",
+      "path": "Plan/E31-Production-ready-local-release/E31.md",
+      "phase": "Local production readiness",
+      "tasks": [
+        "E31-T1",
+        "E31-T2",
+        "E31-T3"
+      ]
+    },
+    {
+      "id": "E32",
+      "title": "Hosting and production deployment",
+      "path": "Plan/E32-Hosting-and-production-deployment/E32.md",
+      "phase": "Final hosting and deployment",
+      "tasks": [
+        "E32-T1",
+        "E32-T2",
+        "E32-T3"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "E1-T1",
+      "title": "Establish CPU reference workspace",
+      "path": "Plan/E1-Workspace-and-product-foundations/E1-Task-1-Establish-CPU-reference-workspace/E1-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E1-T3",
+        "E2-T1",
+        "E2-T2",
+        "E2-T3",
+        "E2-T4",
+        "E2-T5",
+        "E3-T1",
+        "E3-T2",
+        "E3-T3",
+        "E3-T4",
+        "E3-T5",
+        "E4-T1",
+        "E4-T2",
+        "E4-T3",
+        "E4-T4",
+        "E4-T5",
+        "E4-T6",
+        "E5-T1",
+        "E5-T2",
+        "E5-T3",
+        "E5-T4",
+        "E5-T5",
+        "E6-T1",
+        "E6-T2",
+        "E6-T3",
+        "E6-T4",
+        "E7-T1",
+        "E7-T2",
+        "E7-T3",
+        "E7-T4",
+        "E7-T5",
+        "E7-T6",
+        "E8-T1",
+        "E8-T2",
+        "E8-T3",
+        "E8-T4",
+        "E8-T5",
+        "E9-T1",
+        "E9-T2",
+        "E9-T3",
+        "E9-T4",
+        "E9-T5",
+        "E10-T1",
+        "E10-T2",
+        "E10-T3",
+        "E10-T4",
+        "E10-T5",
+        "E11-T1",
+        "E11-T2",
+        "E11-T3",
+        "E11-T4",
+        "E11-T5",
+        "E12-T1",
+        "E12-T2",
+        "E12-T3",
+        "E12-T4",
+        "E12-T5",
+        "E13-T1",
+        "E13-T2",
+        "E13-T3",
+        "E14-T1",
+        "E14-T2",
+        "E14-T3",
+        "E14-T4",
+        "E14-T5",
+        "E15-T1",
+        "E15-T2",
+        "E15-T3",
+        "E15-T4",
+        "E15-T5",
+        "E16-T1",
+        "E16-T2",
+        "E16-T3",
+        "E17-T1",
+        "E17-T2",
+        "E17-T3",
+        "E17-T4",
+        "E18-T1",
+        "E18-T2",
+        "E18-T3",
+        "E18-T4",
+        "E18-T5",
+        "E19-T1",
+        "E19-T2",
+        "E19-T3",
+        "E19-T4",
+        "E20-T1",
+        "E20-T2",
+        "E20-T3",
+        "E20-T4",
+        "E20-T5",
+        "E21-T1",
+        "E21-T2",
+        "E21-T3",
+        "E21-T4",
+        "E22-T1",
+        "E22-T2",
+        "E22-T3",
+        "E22-T4",
+        "E23-T1",
+        "E23-T2",
+        "E23-T3",
+        "E23-T4",
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E27-T9",
+        "E27-T10",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E29-T6",
+        "E29-T7",
+        "E30-T1",
+        "E30-T2",
+        "E30-T3",
+        "E30-T4",
+        "E30-T5",
+        "E30-T6",
+        "E30-T7",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E2-T1",
+        "E2-T2",
+        "E2-T3",
+        "E2-T4",
+        "E2-T5",
+        "E3-T1",
+        "E3-T2",
+        "E3-T3",
+        "E3-T4",
+        "E3-T5",
+        "E4-T1",
+        "E4-T2",
+        "E4-T3",
+        "E4-T4",
+        "E4-T5",
+        "E4-T6",
+        "E5-T1",
+        "E5-T2",
+        "E5-T3",
+        "E5-T4",
+        "E5-T5",
+        "E6-T1",
+        "E6-T2",
+        "E6-T3",
+        "E6-T4",
+        "E7-T1",
+        "E7-T2",
+        "E7-T3",
+        "E7-T4",
+        "E7-T5",
+        "E7-T6",
+        "E8-T1",
+        "E8-T2",
+        "E8-T3",
+        "E8-T4",
+        "E8-T5",
+        "E9-T1",
+        "E9-T2",
+        "E9-T3",
+        "E9-T4",
+        "E9-T5",
+        "E10-T1",
+        "E10-T2",
+        "E10-T3",
+        "E10-T4",
+        "E10-T5",
+        "E11-T1",
+        "E11-T2",
+        "E11-T3",
+        "E11-T4",
+        "E11-T5",
+        "E12-T1",
+        "E12-T2",
+        "E12-T3",
+        "E12-T4",
+        "E12-T5",
+        "E13-T1",
+        "E13-T2",
+        "E13-T3",
+        "E14-T1",
+        "E14-T2",
+        "E14-T3",
+        "E14-T4",
+        "E14-T5",
+        "E15-T1",
+        "E15-T2",
+        "E15-T3",
+        "E15-T4",
+        "E15-T5",
+        "E16-T1",
+        "E16-T2",
+        "E16-T3",
+        "E17-T1",
+        "E17-T2",
+        "E17-T3",
+        "E17-T4",
+        "E18-T1",
+        "E18-T2",
+        "E18-T3",
+        "E18-T4",
+        "E18-T5",
+        "E19-T1",
+        "E19-T2",
+        "E19-T3",
+        "E19-T4",
+        "E20-T1",
+        "E20-T2",
+        "E20-T3",
+        "E20-T4",
+        "E20-T5",
+        "E21-T1",
+        "E21-T2",
+        "E21-T3",
+        "E21-T4",
+        "E22-T1",
+        "E22-T2",
+        "E22-T3",
+        "E22-T4",
+        "E23-T1",
+        "E23-T2",
+        "E23-T3",
+        "E23-T4",
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E27-T9",
+        "E27-T10",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E29-T6",
+        "E29-T7",
+        "E30-T1",
+        "E30-T2",
+        "E30-T3",
+        "E30-T4",
+        "E30-T5",
+        "E30-T6",
+        "E30-T7",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E1-T2",
+      "title": "Define design-to-code contract",
+      "path": "Plan/E1-Workspace-and-product-foundations/E1-Task-2-Define-design-to-code-contract/E1-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E1-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E1-T3",
+      "title": "Define reference workflow and UX baseline",
+      "path": "Plan/E1-Workspace-and-product-foundations/E1-Task-3-Define-reference-workflow-and-UX-baseline/E1-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [],
+      "integrationPrerequisites": [
+        "E1-T1",
+        "E1-T2",
+        "E25-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T5",
+        "E25-T7",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E2-T1",
+        "E30-T1",
+        "E30-T2",
+        "E30-T3",
+        "E30-T4",
+        "E30-T5",
+        "E30-T6",
+        "E30-T7",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [
+        "E25-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T5",
+        "E25-T7",
+        "E25-T8"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E2-T1",
+      "title": "Define normalized scene graph",
+      "path": "Plan/E2-Document-model-and-identity/E2-Task-1-Define-normalized-scene-graph/E2-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1"
+      ],
+      "integrationPrerequisites": [
+        "E1-T3"
+      ],
+      "dependants": [
+        "E2-T2",
+        "E2-T4",
+        "E2-T5",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E27-T9",
+        "E27-T10",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E29-T6",
+        "E29-T7",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E2-T2",
+      "title": "Implement transactional document operations",
+      "path": "Plan/E2-Document-model-and-identity/E2-Task-2-Implement-transactional-document-operations/E2-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1"
+      ],
+      "dependants": [
+        "E2-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E2-T3",
+      "title": "Implement document migrations",
+      "path": "Plan/E2-Document-model-and-identity/E2-Task-3-Implement-document-migrations/E2-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T2",
+        "E25-T4",
+        "E2-T4",
+        "E2-T5"
+      ],
+      "dependants": [
+        "E3-T1",
+        "E6-T1",
+        "E7-T1",
+        "E9-T1",
+        "E15-T1",
+        "E18-T1",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [
+        "E25-T4",
+        "E25-T5"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E2-T4",
+      "title": "Define scene identity migration fixtures",
+      "path": "Plan/E2-Document-model-and-identity/E2-Task-4-Define-scene-identity-migration-fixtures/E2-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1"
+      ],
+      "dependants": [
+        "E2-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E2-T5",
+      "title": "Implement command schema validation",
+      "path": "Plan/E2-Document-model-and-identity/E2-Task-5-Implement-command-schema-validation/E2-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1"
+      ],
+      "dependants": [
+        "E2-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E3-T1",
+      "title": "Implement coordinate transforms",
+      "path": "Plan/E3-Viewport-and-canvas-engine/E3-Task-1-Implement-coordinate-transforms/E3-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1"
+      ],
+      "integrationPrerequisites": [
+        "E2-T3"
+      ],
+      "dependants": [
+        "E3-T2",
+        "E3-T4",
+        "E3-T5",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E3-T2",
+      "title": "Implement scene rendering and culling",
+      "path": "Plan/E3-Viewport-and-canvas-engine/E3-Task-2-Implement-scene-rendering-and-culling/E3-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E3-T1"
+      ],
+      "dependants": [
+        "E3-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E3-T3",
+      "title": "Implement hit testing and selection",
+      "path": "Plan/E3-Viewport-and-canvas-engine/E3-Task-3-Implement-hit-testing-and-selection/E3-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E3-T2",
+        "E26-T1",
+        "E26-T8",
+        "E3-T4",
+        "E3-T5"
+      ],
+      "dependants": [
+        "E4-T1",
+        "E5-T1",
+        "E6-T1",
+        "E7-T1",
+        "E8-T1",
+        "E23-T1",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [
+        "E26-T1",
+        "E26-T8"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E3-T4",
+      "title": "Implement viewport pan zoom and input mapping",
+      "path": "Plan/E3-Viewport-and-canvas-engine/E3-Task-4-Implement-viewport-pan-zoom-and-input-mapping/E3-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E3-T1"
+      ],
+      "dependants": [
+        "E3-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E3-T5",
+      "title": "Implement spatial index and invalidation",
+      "path": "Plan/E3-Viewport-and-canvas-engine/E3-Task-5-Implement-spatial-index-and-invalidation/E3-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E3-T1"
+      ],
+      "dependants": [
+        "E3-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E4-T1",
+      "title": "Implement paths and curves",
+      "path": "Plan/E4-Vector-geometry-and-drawing/E4-Task-1-Implement-paths-and-curves/E4-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E3-T3"
+      ],
+      "dependants": [
+        "E4-T2",
+        "E4-T4",
+        "E4-T5",
+        "E4-T6",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E4-T2",
+      "title": "Implement shape and boolean operations",
+      "path": "Plan/E4-Vector-geometry-and-drawing/E4-Task-2-Implement-shape-and-boolean-operations/E4-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E4-T1"
+      ],
+      "dependants": [
+        "E4-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E4-T3",
+      "title": "Implement masks and clipping",
+      "path": "Plan/E4-Vector-geometry-and-drawing/E4-Task-3-Implement-masks-and-clipping/E4-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E4-T2",
+        "E4-T4",
+        "E4-T5",
+        "E4-T6"
+      ],
+      "dependants": [
+        "E8-T1",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E4-T4",
+      "title": "Implement editable B\u00e9zier path topology",
+      "path": "Plan/E4-Vector-geometry-and-drawing/E4-Task-4-Implement-editable-B-zier-path-topology/E4-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E4-T1"
+      ],
+      "dependants": [
+        "E4-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E4-T5",
+      "title": "Implement vector boolean fixture corpus",
+      "path": "Plan/E4-Vector-geometry-and-drawing/E4-Task-5-Implement-vector-boolean-fixture-corpus/E4-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E4-T1"
+      ],
+      "dependants": [
+        "E4-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E4-T6",
+      "title": "Implement clipping and mask transform semantics",
+      "path": "Plan/E4-Vector-geometry-and-drawing/E4-Task-6-Implement-clipping-and-mask-transform-semantics/E4-Task-6.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E4-T1"
+      ],
+      "dependants": [
+        "E4-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E5-T1",
+      "title": "Implement rich text document model",
+      "path": "Plan/E5-Typography-and-text-editing/E5-Task-1-Implement-rich-text-document-model/E5-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E3-T3"
+      ],
+      "dependants": [
+        "E5-T2",
+        "E5-T4",
+        "E5-T5",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E5-T2",
+      "title": "Implement browser-measured text layout",
+      "path": "Plan/E5-Typography-and-text-editing/E5-Task-2-Implement-browser-measured-text-layout/E5-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E5-T1"
+      ],
+      "dependants": [
+        "E5-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E5-T3",
+      "title": "Implement text editing and IME",
+      "path": "Plan/E5-Typography-and-text-editing/E5-Task-3-Implement-text-editing-and-IME/E5-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E5-T2",
+        "E26-T6",
+        "E5-T4",
+        "E5-T5"
+      ],
+      "dependants": [
+        "E6-T1",
+        "E8-T1",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [
+        "E26-T6"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E5-T4",
+      "title": "Implement text selection and grapheme navigation",
+      "path": "Plan/E5-Typography-and-text-editing/E5-Task-4-Implement-text-selection-and-grapheme-navigation/E5-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E5-T1"
+      ],
+      "dependants": [
+        "E5-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E5-T5",
+      "title": "Implement rich text style span operations",
+      "path": "Plan/E5-Typography-and-text-editing/E5-Task-5-Implement-rich-text-style-span-operations/E5-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E5-T1"
+      ],
+      "dependants": [
+        "E5-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E6-T1",
+      "title": "Implement box model and positioning",
+      "path": "Plan/E6-Browser-CSS-layout-and-constraints/E6-Task-1-Implement-box-model-and-positioning/E6-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T3",
+        "E3-T3",
+        "E5-T3"
+      ],
+      "dependants": [
+        "E6-T2",
+        "E6-T4",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E6-T2",
+      "title": "Implement flex and grid editing",
+      "path": "Plan/E6-Browser-CSS-layout-and-constraints/E6-Task-2-Implement-flex-and-grid-editing/E6-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E6-T1"
+      ],
+      "dependants": [
+        "E6-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E6-T3",
+      "title": "Implement breakpoints and container queries",
+      "path": "Plan/E6-Browser-CSS-layout-and-constraints/E6-Task-3-Implement-breakpoints-and-container-queries/E6-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E6-T2",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E6-T4"
+      ],
+      "dependants": [
+        "E8-T1",
+        "E9-T1",
+        "E11-T1",
+        "E12-T1",
+        "E14-T1",
+        "E23-T1",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E6-T4",
+      "title": "Implement absolute and relative positioning controls",
+      "path": "Plan/E6-Browser-CSS-layout-and-constraints/E6-Task-4-Implement-absolute-and-relative-positioning-controls/E6-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E6-T1"
+      ],
+      "dependants": [
+        "E6-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E7-T1",
+      "title": "Implement CSS styles and effects",
+      "path": "Plan/E7-Visual-styling-and-assets/E7-Task-1-Implement-CSS-styles-and-effects/E7-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T3",
+        "E3-T3"
+      ],
+      "dependants": [
+        "E7-T2",
+        "E7-T4",
+        "E7-T5",
+        "E7-T6",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E7-T2",
+      "title": "Implement asset ingestion and metadata",
+      "path": "Plan/E7-Visual-styling-and-assets/E7-Task-2-Implement-asset-ingestion-and-metadata/E7-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E7-T1"
+      ],
+      "dependants": [
+        "E7-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E7-T3",
+      "title": "Implement style cascade and reusable tokens",
+      "path": "Plan/E7-Visual-styling-and-assets/E7-Task-3-Implement-style-cascade-and-reusable-tokens/E7-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E7-T2",
+        "E7-T4",
+        "E7-T5",
+        "E7-T6"
+      ],
+      "dependants": [
+        "E8-T1",
+        "E10-T1",
+        "E11-T1",
+        "E12-T1",
+        "E15-T1",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E7-T4",
+      "title": "Implement asset content-addressed store",
+      "path": "Plan/E7-Visual-styling-and-assets/E7-Task-4-Implement-asset-content-addressed-store/E7-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E7-T1"
+      ],
+      "dependants": [
+        "E7-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E7-T5",
+      "title": "Implement gradients and border style editor",
+      "path": "Plan/E7-Visual-styling-and-assets/E7-Task-5-Implement-gradients-and-border-style-editor/E7-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E7-T1"
+      ],
+      "dependants": [
+        "E7-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E7-T6",
+      "title": "Implement theme and variable cascade preview",
+      "path": "Plan/E7-Visual-styling-and-assets/E7-Task-6-Implement-theme-and-variable-cascade-preview/E7-Task-6.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E7-T1"
+      ],
+      "dependants": [
+        "E7-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E8-T1",
+      "title": "Implement transform and resize tools",
+      "path": "Plan/E8-Editing-interactions-and-history/E8-Task-1-Implement-transform-and-resize-tools/E8-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E3-T3",
+        "E4-T3",
+        "E5-T3",
+        "E6-T3",
+        "E7-T3"
+      ],
+      "dependants": [
+        "E8-T2",
+        "E8-T4",
+        "E8-T5",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E8-T2",
+      "title": "Implement undo redo and command transactions",
+      "path": "Plan/E8-Editing-interactions-and-history/E8-Task-2-Implement-undo-redo-and-command-transactions/E8-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E8-T1"
+      ],
+      "dependants": [
+        "E8-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E8-T3",
+      "title": "Implement clipboard and keyboard command routing",
+      "path": "Plan/E8-Editing-interactions-and-history/E8-Task-3-Implement-clipboard-and-keyboard-command-routing/E8-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E8-T2",
+        "E28-T1",
+        "E28-T2",
+        "E8-T4",
+        "E8-T5"
+      ],
+      "dependants": [
+        "E9-T1",
+        "E14-T1",
+        "E21-T1",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [
+        "E28-T1",
+        "E28-T2"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E8-T4",
+      "title": "Implement multi-selection transform transaction",
+      "path": "Plan/E8-Editing-interactions-and-history/E8-Task-4-Implement-multi-selection-transform-transaction/E8-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E8-T1"
+      ],
+      "dependants": [
+        "E8-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E8-T5",
+      "title": "Implement copy paste and cross-document ID remap",
+      "path": "Plan/E8-Editing-interactions-and-history/E8-Task-5-Implement-copy-paste-and-cross-document-ID-remap/E8-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E8-T1"
+      ],
+      "dependants": [
+        "E8-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E9-T1",
+      "title": "Implement component definitions and instances",
+      "path": "Plan/E9-Components-and-variants/E9-Task-1-Implement-component-definitions-and-instances/E9-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T3",
+        "E6-T3",
+        "E8-T3"
+      ],
+      "dependants": [
+        "E9-T2",
+        "E9-T4",
+        "E9-T5",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E9-T2",
+      "title": "Implement variants and typed properties",
+      "path": "Plan/E9-Components-and-variants/E9-Task-2-Implement-variants-and-typed-properties/E9-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E9-T1"
+      ],
+      "dependants": [
+        "E9-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E9-T3",
+      "title": "Implement detach and component upgrades",
+      "path": "Plan/E9-Components-and-variants/E9-Task-3-Implement-detach-and-component-upgrades/E9-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E9-T2",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E9-T4",
+        "E9-T5"
+      ],
+      "dependants": [
+        "E10-T1",
+        "E11-T1",
+        "E12-T1",
+        "E14-T1",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [
+        "E27-T2",
+        "E27-T3",
+        "E27-T4"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E9-T4",
+      "title": "Implement component instance override tracking",
+      "path": "Plan/E9-Components-and-variants/E9-Task-4-Implement-component-instance-override-tracking/E9-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E9-T1"
+      ],
+      "dependants": [
+        "E9-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E9-T5",
+      "title": "Implement component detach and reattach rules",
+      "path": "Plan/E9-Components-and-variants/E9-Task-5-Implement-component-detach-and-reattach-rules/E9-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E9-T1"
+      ],
+      "dependants": [
+        "E9-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E10-T1",
+      "title": "Implement library publishing and versioning",
+      "path": "Plan/E10-Design-system-governance/E10-Task-1-Implement-library-publishing-and-versioning/E10-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E7-T3",
+        "E9-T3"
+      ],
+      "dependants": [
+        "E10-T2",
+        "E10-T4",
+        "E10-T5",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E10-T2",
+      "title": "Implement token interchange",
+      "path": "Plan/E10-Design-system-governance/E10-Task-2-Implement-token-interchange/E10-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E10-T1"
+      ],
+      "dependants": [
+        "E10-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E10-T3",
+      "title": "Implement governance and usage analysis",
+      "path": "Plan/E10-Design-system-governance/E10-Task-3-Implement-governance-and-usage-analysis/E10-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E10-T2",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E10-T4",
+        "E10-T5"
+      ],
+      "dependants": [
+        "E12-T1",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [
+        "E29-T1",
+        "E29-T2",
+        "E29-T3"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E10-T4",
+      "title": "Implement library dependency cycle detection",
+      "path": "Plan/E10-Design-system-governance/E10-Task-4-Implement-library-dependency-cycle-detection/E10-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E10-T1"
+      ],
+      "dependants": [
+        "E10-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E10-T5",
+      "title": "Implement usage and impact index",
+      "path": "Plan/E10-Design-system-governance/E10-Task-5-Implement-usage-and-impact-index/E10-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E10-T1"
+      ],
+      "dependants": [
+        "E10-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E11-T1",
+      "title": "Parse and sanitize supported source",
+      "path": "Plan/E11-HTML-and-CSS-source-ingestion/E11-Task-1-Parse-and-sanitize-supported-source/E11-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E6-T3",
+        "E7-T3",
+        "E9-T3"
+      ],
+      "dependants": [
+        "E11-T2",
+        "E11-T4",
+        "E11-T5",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E11-T2",
+      "title": "Map cascade and layout to model",
+      "path": "Plan/E11-HTML-and-CSS-source-ingestion/E11-Task-2-Map-cascade-and-layout-to-model/E11-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E11-T1"
+      ],
+      "dependants": [
+        "E11-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E11-T3",
+      "title": "Implement asset and source provenance",
+      "path": "Plan/E11-HTML-and-CSS-source-ingestion/E11-Task-3-Implement-asset-and-source-provenance/E11-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E11-T2",
+        "E27-T1",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E11-T4",
+        "E11-T5"
+      ],
+      "dependants": [
+        "E12-T1",
+        "E22-T1",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [
+        "E27-T1",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E11-T4",
+      "title": "Implement HTML sanitization and source preservation",
+      "path": "Plan/E11-HTML-and-CSS-source-ingestion/E11-Task-4-Implement-HTML-sanitization-and-source-preservation/E11-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E11-T1"
+      ],
+      "dependants": [
+        "E11-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E11-T5",
+      "title": "Implement CSS cascade provenance",
+      "path": "Plan/E11-HTML-and-CSS-source-ingestion/E11-Task-5-Implement-CSS-cascade-provenance/E11-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E11-T1"
+      ],
+      "dependants": [
+        "E11-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E12-T1",
+      "title": "Implement semantic HTML/CSS generator",
+      "path": "Plan/E12-TypeScript-and-React-code-generation/E12-Task-1-Implement-semantic-HTML-CSS-generator/E12-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E6-T3",
+        "E7-T3",
+        "E9-T3",
+        "E10-T3",
+        "E11-T3"
+      ],
+      "dependants": [
+        "E12-T2",
+        "E12-T4",
+        "E12-T5",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E12-T2",
+      "title": "Implement typed TSX component generation",
+      "path": "Plan/E12-TypeScript-and-React-code-generation/E12-Task-2-Implement-typed-TSX-component-generation/E12-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E12-T1"
+      ],
+      "dependants": [
+        "E12-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E12-T3",
+      "title": "Implement reproducible export and source maps",
+      "path": "Plan/E12-TypeScript-and-React-code-generation/E12-Task-3-Implement-reproducible-export-and-source-maps/E12-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E12-T2",
+        "E27-T9",
+        "E12-T4",
+        "E12-T5"
+      ],
+      "dependants": [
+        "E20-T1",
+        "E22-T1",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [
+        "E27-T9"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E12-T4",
+      "title": "Implement code export formatting and stable IDs",
+      "path": "Plan/E12-TypeScript-and-React-code-generation/E12-Task-4-Implement-code-export-formatting-and-stable-IDs/E12-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E12-T1"
+      ],
+      "dependants": [
+        "E12-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E12-T5",
+      "title": "Implement export asset dependency closure",
+      "path": "Plan/E12-TypeScript-and-React-code-generation/E12-Task-5-Implement-export-asset-dependency-closure/E12-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E12-T1"
+      ],
+      "dependants": [
+        "E12-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E13-T1",
+      "title": "Implement supported TSX/CSS parser",
+      "path": "Plan/E13-Bidirectional-source-reconciliation/E13-Task-1-Implement-supported-TSX-CSS-parser/E13-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1"
+      ],
+      "integrationPrerequisites": [
+        "E25-T1"
+      ],
+      "dependants": [
+        "E13-T2",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E13-T2",
+      "title": "Implement three-way design/source diff",
+      "path": "Plan/E13-Bidirectional-source-reconciliation/E13-Task-2-Implement-three-way-design-source-diff/E13-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E13-T1"
+      ],
+      "dependants": [
+        "E13-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E13-T3",
+      "title": "Implement safe writeback and verification",
+      "path": "Plan/E13-Bidirectional-source-reconciliation/E13-Task-3-Implement-safe-writeback-and-verification/E13-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E13-T2",
+        "E25-T2",
+        "E25-T6"
+      ],
+      "dependants": [
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [
+        "E25-T2",
+        "E25-T6"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E14-T1",
+      "title": "Implement interaction state graph",
+      "path": "Plan/E14-Prototype-interactions-and-accessibility/E14-Task-1-Implement-interaction-state-graph/E14-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E6-T3",
+        "E8-T3",
+        "E9-T3"
+      ],
+      "dependants": [
+        "E14-T2",
+        "E14-T4",
+        "E14-T5",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E14-T2",
+      "title": "Implement accessible semantic editing",
+      "path": "Plan/E14-Prototype-interactions-and-accessibility/E14-Task-2-Implement-accessible-semantic-editing/E14-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E14-T1"
+      ],
+      "dependants": [
+        "E14-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E14-T3",
+      "title": "Implement preview and device simulation",
+      "path": "Plan/E14-Prototype-interactions-and-accessibility/E14-Task-3-Implement-preview-and-device-simulation/E14-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E14-T2",
+        "E26-T7",
+        "E14-T4",
+        "E14-T5"
+      ],
+      "dependants": [
+        "E20-T1",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [
+        "E26-T7"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E14-T4",
+      "title": "Implement interaction graph state and event validation",
+      "path": "Plan/E14-Prototype-interactions-and-accessibility/E14-Task-4-Implement-interaction-graph-state-and-event-validation/E14-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E14-T1"
+      ],
+      "dependants": [
+        "E14-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E14-T5",
+      "title": "Implement responsive preview and keyboard flows",
+      "path": "Plan/E14-Prototype-interactions-and-accessibility/E14-Task-5-Implement-responsive-preview-and-keyboard-flows/E14-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E14-T1"
+      ],
+      "dependants": [
+        "E14-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E15-T1",
+      "title": "Implement durable local document storage",
+      "path": "Plan/E15-Local-persistence-and-offline-use/E15-Task-1-Implement-durable-local-document-storage/E15-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T3",
+        "E7-T3"
+      ],
+      "dependants": [
+        "E15-T2",
+        "E15-T4",
+        "E15-T5",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E15-T2",
+      "title": "Implement project files and portable archives",
+      "path": "Plan/E15-Local-persistence-and-offline-use/E15-Task-2-Implement-project-files-and-portable-archives/E15-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E15-T1"
+      ],
+      "dependants": [
+        "E15-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E15-T3",
+      "title": "Implement recovery history and retention",
+      "path": "Plan/E15-Local-persistence-and-offline-use/E15-Task-3-Implement-recovery-history-and-retention/E15-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E15-T2",
+        "E15-T4",
+        "E15-T5"
+      ],
+      "dependants": [
+        "E19-T1",
+        "E22-T1",
+        "E23-T1",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E15-T4",
+      "title": "Implement atomic local document persistence",
+      "path": "Plan/E15-Local-persistence-and-offline-use/E15-Task-4-Implement-atomic-local-document-persistence/E15-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E15-T1"
+      ],
+      "dependants": [
+        "E15-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E15-T5",
+      "title": "Implement portable project archive schema",
+      "path": "Plan/E15-Local-persistence-and-offline-use/E15-Task-5-Implement-portable-project-archive-schema/E15-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E15-T1"
+      ],
+      "dependants": [
+        "E15-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E16-T1",
+      "title": "Choose and prove convergence model",
+      "path": "Plan/E16-Collaboration-data-model/E16-Task-1-Choose-and-prove-convergence-model/E16-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1"
+      ],
+      "integrationPrerequisites": [
+        "E25-T4"
+      ],
+      "dependants": [
+        "E16-T2",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E16-T2",
+      "title": "Implement collaborative operations",
+      "path": "Plan/E16-Collaboration-data-model/E16-Task-2-Implement-collaborative-operations/E16-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E16-T1"
+      ],
+      "dependants": [
+        "E16-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E16-T3",
+      "title": "Implement collaborative undo and compaction",
+      "path": "Plan/E16-Collaboration-data-model/E16-Task-3-Implement-collaborative-undo-and-compaction/E16-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E16-T2",
+        "E28-T1",
+        "E28-T2",
+        "E28-T6"
+      ],
+      "dependants": [
+        "E17-T1",
+        "E19-T1",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [
+        "E28-T1",
+        "E28-T2",
+        "E28-T6"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E17-T1",
+      "title": "Implement sync and resume protocol",
+      "path": "Plan/E17-Realtime-collaboration-transport/E17-Task-1-Implement-sync-and-resume-protocol/E17-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E16-T3",
+        "E18-T3"
+      ],
+      "dependants": [
+        "E17-T2",
+        "E17-T4",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E17-T2",
+      "title": "Implement presence and cursors",
+      "path": "Plan/E17-Realtime-collaboration-transport/E17-Task-2-Implement-presence-and-cursors/E17-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E17-T1"
+      ],
+      "dependants": [
+        "E17-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E17-T3",
+      "title": "Implement concurrent load and reconnection",
+      "path": "Plan/E17-Realtime-collaboration-transport/E17-Task-3-Implement-concurrent-load-and-reconnection/E17-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E17-T2",
+        "E28-T5",
+        "E28-T7",
+        "E17-T4"
+      ],
+      "dependants": [
+        "E19-T1",
+        "E23-T1",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [
+        "E28-T5",
+        "E28-T7"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E17-T4",
+      "title": "Implement realtime transport reconnect protocol",
+      "path": "Plan/E17-Realtime-collaboration-transport/E17-Task-4-Implement-realtime-transport-reconnect-protocol/E17-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E17-T1"
+      ],
+      "dependants": [
+        "E17-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E18-T1",
+      "title": "Implement accounts and workspace membership",
+      "path": "Plan/E18-Organization-identity-and-permissions/E18-Task-1-Implement-accounts-and-workspace-membership/E18-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T3"
+      ],
+      "dependants": [
+        "E18-T2",
+        "E18-T4",
+        "E18-T5",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E29-T6",
+        "E29-T7",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E18-T2",
+      "title": "Implement document-level permissions",
+      "path": "Plan/E18-Organization-identity-and-permissions/E18-Task-2-Implement-document-level-permissions/E18-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E18-T1"
+      ],
+      "dependants": [
+        "E18-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E18-T3",
+      "title": "Implement audit and access lifecycle",
+      "path": "Plan/E18-Organization-identity-and-permissions/E18-Task-3-Implement-audit-and-access-lifecycle/E18-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E18-T2",
+        "E18-T4",
+        "E18-T5"
+      ],
+      "dependants": [
+        "E17-T1",
+        "E20-T1",
+        "E21-T1",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E18-T4",
+      "title": "Implement granular project permission policy",
+      "path": "Plan/E18-Organization-identity-and-permissions/E18-Task-4-Implement-granular-project-permission-policy/E18-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E18-T1"
+      ],
+      "dependants": [
+        "E18-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E18-T5",
+      "title": "Implement access revocation and share links",
+      "path": "Plan/E18-Organization-identity-and-permissions/E18-Task-5-Implement-access-revocation-and-share-links/E18-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E18-T1"
+      ],
+      "dependants": [
+        "E18-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E19-T1",
+      "title": "Implement immutable checkpoints and branches",
+      "path": "Plan/E19-Branching-review-and-version-control/E19-Task-1-Implement-immutable-checkpoints-and-branches/E19-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E15-T3",
+        "E16-T3",
+        "E17-T3"
+      ],
+      "dependants": [
+        "E19-T2",
+        "E19-T4",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E19-T2",
+      "title": "Implement visual and semantic diffs",
+      "path": "Plan/E19-Branching-review-and-version-control/E19-Task-2-Implement-visual-and-semantic-diffs/E19-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E19-T1"
+      ],
+      "dependants": [
+        "E19-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E19-T3",
+      "title": "Implement merge review and approvals",
+      "path": "Plan/E19-Branching-review-and-version-control/E19-Task-3-Implement-merge-review-and-approvals/E19-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E19-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T8",
+        "E19-T4"
+      ],
+      "dependants": [
+        "E20-T1",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [
+        "E28-T3",
+        "E28-T4",
+        "E28-T8"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E19-T4",
+      "title": "Implement semantic branch diff",
+      "path": "Plan/E19-Branching-review-and-version-control/E19-Task-4-Implement-semantic-branch-diff/E19-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E19-T1"
+      ],
+      "dependants": [
+        "E19-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E20-T1",
+      "title": "Implement anchored comments and mentions",
+      "path": "Plan/E20-Comments-handoff-and-inspection/E20-Task-1-Implement-anchored-comments-and-mentions/E20-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E12-T3",
+        "E14-T3",
+        "E18-T3",
+        "E19-T3"
+      ],
+      "dependants": [
+        "E20-T2",
+        "E20-T4",
+        "E20-T5",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E20-T2",
+      "title": "Implement developer inspector",
+      "path": "Plan/E20-Comments-handoff-and-inspection/E20-Task-2-Implement-developer-inspector/E20-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E20-T1"
+      ],
+      "dependants": [
+        "E20-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E20-T3",
+      "title": "Implement handoff package",
+      "path": "Plan/E20-Comments-handoff-and-inspection/E20-Task-3-Implement-handoff-package/E20-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E20-T2",
+        "E20-T4",
+        "E20-T5"
+      ],
+      "dependants": [
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E20-T4",
+      "title": "Implement comment anchor migration",
+      "path": "Plan/E20-Comments-handoff-and-inspection/E20-Task-4-Implement-comment-anchor-migration/E20-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E20-T1"
+      ],
+      "dependants": [
+        "E20-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E20-T5",
+      "title": "Implement developer inspector authored vs computed values",
+      "path": "Plan/E20-Comments-handoff-and-inspection/E20-Task-5-Implement-developer-inspector-authored-vs-computed-values/E20-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E20-T1"
+      ],
+      "dependants": [
+        "E20-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E21-T1",
+      "title": "Define versioned extension API",
+      "path": "Plan/E21-Extensibility-and-plugin-boundaries/E21-Task-1-Define-versioned-extension-API/E21-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E8-T3",
+        "E18-T3"
+      ],
+      "dependants": [
+        "E21-T2",
+        "E21-T4",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E21-T2",
+      "title": "Implement isolated plugin execution",
+      "path": "Plan/E21-Extensibility-and-plugin-boundaries/E21-Task-2-Implement-isolated-plugin-execution/E21-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E21-T1"
+      ],
+      "dependants": [
+        "E21-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E21-T3",
+      "title": "Implement plugin lifecycle and compatibility",
+      "path": "Plan/E21-Extensibility-and-plugin-boundaries/E21-Task-3-Implement-plugin-lifecycle-and-compatibility/E21-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E21-T2",
+        "E29-T4",
+        "E29-T5",
+        "E29-T6",
+        "E21-T4"
+      ],
+      "dependants": [
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [
+        "E29-T4",
+        "E29-T5",
+        "E29-T6"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E21-T4",
+      "title": "Implement extension API compatibility versioning",
+      "path": "Plan/E21-Extensibility-and-plugin-boundaries/E21-Task-4-Implement-extension-API-compatibility-versioning/E21-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E21-T1"
+      ],
+      "dependants": [
+        "E21-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E22-T1",
+      "title": "Implement SVG and raster exports",
+      "path": "Plan/E22-Interchange-and-migration/E22-Task-1-Implement-SVG-and-raster-exports/E22-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E11-T3",
+        "E12-T3",
+        "E15-T3"
+      ],
+      "dependants": [
+        "E22-T2",
+        "E22-T4",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E22-T2",
+      "title": "Implement documented external design import",
+      "path": "Plan/E22-Interchange-and-migration/E22-Task-2-Implement-documented-external-design-import/E22-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E22-T1"
+      ],
+      "dependants": [
+        "E22-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E22-T3",
+      "title": "Implement project migration diagnostics",
+      "path": "Plan/E22-Interchange-and-migration/E22-Task-3-Implement-project-migration-diagnostics/E22-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E22-T2",
+        "E30-T3",
+        "E30-T4",
+        "E22-T4"
+      ],
+      "dependants": [
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [
+        "E30-T3",
+        "E30-T4"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E22-T4",
+      "title": "Implement documented interchange loss matrix",
+      "path": "Plan/E22-Interchange-and-migration/E22-Task-4-Implement-documented-interchange-loss-matrix/E22-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E22-T1"
+      ],
+      "dependants": [
+        "E22-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E23-T1",
+      "title": "Build CPU-only benchmark corpus",
+      "path": "Plan/E23-Performance-and-large-documents/E23-Task-1-Build-CPU-only-benchmark-corpus/E23-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E3-T3",
+        "E6-T3",
+        "E15-T3",
+        "E17-T3"
+      ],
+      "dependants": [
+        "E23-T2",
+        "E23-T4",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E23-T2",
+      "title": "Optimize rendering and incremental layout",
+      "path": "Plan/E23-Performance-and-large-documents/E23-Task-2-Optimize-rendering-and-incremental-layout/E23-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E23-T1"
+      ],
+      "dependants": [
+        "E23-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E23-T3",
+      "title": "Optimize storage and sync",
+      "path": "Plan/E23-Performance-and-large-documents/E23-Task-3-Optimize-storage-and-sync/E23-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E23-T2",
+        "E30-T5",
+        "E30-T6",
+        "E23-T4"
+      ],
+      "dependants": [
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [
+        "E30-T5",
+        "E30-T6"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E23-T4",
+      "title": "Implement interaction latency instrumentation",
+      "path": "Plan/E23-Performance-and-large-documents/E23-Task-4-Implement-interaction-latency-instrumentation/E23-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E23-T1"
+      ],
+      "dependants": [
+        "E23-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E24-T1",
+      "title": "Threat-model browser and server boundaries",
+      "path": "Plan/E24-Security-privacy-and-accessibility-qualification/E24-Task-1-Threat-model-browser-and-server-boundaries/E24-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1"
+      ],
+      "integrationPrerequisites": [
+        "E25-T8"
+      ],
+      "dependants": [
+        "E24-T2",
+        "E24-T4",
+        "E24-T5",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E24-T2",
+      "title": "Qualify accessibility and localization",
+      "path": "Plan/E24-Security-privacy-and-accessibility-qualification/E24-Task-2-Qualify-accessibility-and-localization/E24-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E24-T1"
+      ],
+      "dependants": [
+        "E24-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E24-T3",
+      "title": "Qualify backup and recovery",
+      "path": "Plan/E24-Security-privacy-and-accessibility-qualification/E24-Task-3-Qualify-backup-and-recovery/E24-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E24-T2",
+        "E30-T7",
+        "E24-T4",
+        "E24-T5"
+      ],
+      "dependants": [
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [
+        "E30-T7"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E24-T4",
+      "title": "Implement cross-tenant document security matrix",
+      "path": "Plan/E24-Security-privacy-and-accessibility-qualification/E24-Task-4-Implement-cross-tenant-document-security-matrix/E24-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E24-T1"
+      ],
+      "dependants": [
+        "E24-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E24-T5",
+      "title": "Implement localization and keyboard accessibility audit",
+      "path": "Plan/E24-Security-privacy-and-accessibility-qualification/E24-Task-5-Implement-localization-and-keyboard-accessibility-audit/E24-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E24-T1"
+      ],
+      "dependants": [
+        "E24-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E25-T1",
+      "title": "Specify source ownership and editable subset",
+      "path": "Plan/E25-Source-first-architecture-feasibility/E25-Task-1-Specify-source-ownership-and-editable-subset/E25-Task-1.md",
+      "kind": "engineering slice",
+      "prerequisites": [],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E1-T3",
+        "E2-T2",
+        "E2-T3",
+        "E2-T4",
+        "E2-T5",
+        "E3-T2",
+        "E3-T3",
+        "E3-T4",
+        "E3-T5",
+        "E4-T1",
+        "E4-T2",
+        "E4-T3",
+        "E4-T4",
+        "E4-T5",
+        "E4-T6",
+        "E5-T1",
+        "E5-T2",
+        "E5-T3",
+        "E5-T4",
+        "E5-T5",
+        "E6-T1",
+        "E6-T2",
+        "E6-T3",
+        "E6-T4",
+        "E7-T1",
+        "E7-T2",
+        "E7-T3",
+        "E7-T4",
+        "E7-T5",
+        "E7-T6",
+        "E8-T1",
+        "E8-T2",
+        "E8-T3",
+        "E8-T4",
+        "E8-T5",
+        "E9-T1",
+        "E9-T2",
+        "E9-T3",
+        "E9-T4",
+        "E9-T5",
+        "E10-T1",
+        "E10-T2",
+        "E10-T3",
+        "E10-T4",
+        "E10-T5",
+        "E11-T1",
+        "E11-T2",
+        "E11-T3",
+        "E11-T4",
+        "E11-T5",
+        "E12-T1",
+        "E12-T2",
+        "E12-T3",
+        "E12-T4",
+        "E12-T5",
+        "E13-T1",
+        "E13-T2",
+        "E13-T3",
+        "E14-T1",
+        "E14-T2",
+        "E14-T3",
+        "E14-T4",
+        "E14-T5",
+        "E15-T1",
+        "E15-T2",
+        "E15-T3",
+        "E15-T4",
+        "E15-T5",
+        "E16-T2",
+        "E16-T3",
+        "E17-T1",
+        "E17-T2",
+        "E17-T3",
+        "E17-T4",
+        "E18-T1",
+        "E18-T2",
+        "E18-T3",
+        "E18-T4",
+        "E18-T5",
+        "E19-T1",
+        "E19-T2",
+        "E19-T3",
+        "E19-T4",
+        "E20-T1",
+        "E20-T2",
+        "E20-T3",
+        "E20-T4",
+        "E20-T5",
+        "E21-T1",
+        "E21-T2",
+        "E21-T3",
+        "E21-T4",
+        "E22-T1",
+        "E22-T2",
+        "E22-T3",
+        "E22-T4",
+        "E23-T1",
+        "E23-T2",
+        "E23-T3",
+        "E23-T4",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E25-T2",
+        "E25-T5",
+        "E25-T6",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E27-T9",
+        "E27-T10",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E29-T6",
+        "E29-T7",
+        "E30-T1",
+        "E30-T2",
+        "E30-T3",
+        "E30-T4",
+        "E30-T5",
+        "E30-T6",
+        "E30-T7",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E2-T2",
+        "E2-T3",
+        "E2-T4",
+        "E2-T5",
+        "E3-T2",
+        "E3-T3",
+        "E3-T4",
+        "E3-T5",
+        "E4-T1",
+        "E4-T2",
+        "E4-T3",
+        "E4-T4",
+        "E4-T5",
+        "E4-T6",
+        "E5-T1",
+        "E5-T2",
+        "E5-T3",
+        "E5-T4",
+        "E5-T5",
+        "E6-T1",
+        "E6-T2",
+        "E6-T3",
+        "E6-T4",
+        "E7-T1",
+        "E7-T2",
+        "E7-T3",
+        "E7-T4",
+        "E7-T5",
+        "E7-T6",
+        "E8-T1",
+        "E8-T2",
+        "E8-T3",
+        "E8-T4",
+        "E8-T5",
+        "E9-T1",
+        "E9-T2",
+        "E9-T3",
+        "E9-T4",
+        "E9-T5",
+        "E10-T1",
+        "E10-T2",
+        "E10-T3",
+        "E10-T4",
+        "E10-T5",
+        "E11-T1",
+        "E11-T2",
+        "E11-T3",
+        "E11-T4",
+        "E11-T5",
+        "E12-T1",
+        "E12-T2",
+        "E12-T3",
+        "E12-T4",
+        "E12-T5",
+        "E13-T2",
+        "E13-T3",
+        "E14-T1",
+        "E14-T2",
+        "E14-T3",
+        "E14-T4",
+        "E14-T5",
+        "E15-T1",
+        "E15-T2",
+        "E15-T3",
+        "E15-T4",
+        "E15-T5",
+        "E16-T2",
+        "E16-T3",
+        "E17-T1",
+        "E17-T2",
+        "E17-T3",
+        "E17-T4",
+        "E18-T1",
+        "E18-T2",
+        "E18-T3",
+        "E18-T4",
+        "E18-T5",
+        "E19-T1",
+        "E19-T2",
+        "E19-T3",
+        "E19-T4",
+        "E20-T1",
+        "E20-T2",
+        "E20-T3",
+        "E20-T4",
+        "E20-T5",
+        "E21-T1",
+        "E21-T2",
+        "E21-T3",
+        "E21-T4",
+        "E22-T1",
+        "E22-T2",
+        "E22-T3",
+        "E22-T4",
+        "E23-T1",
+        "E23-T2",
+        "E23-T3",
+        "E23-T4",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E25-T2",
+        "E25-T5",
+        "E25-T6",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E27-T9",
+        "E27-T10",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E29-T6",
+        "E29-T7",
+        "E30-T1",
+        "E30-T2",
+        "E30-T3",
+        "E30-T4",
+        "E30-T5",
+        "E30-T6",
+        "E30-T7",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E25-T2",
+      "title": "Prove source-to-visual-to-source round trip",
+      "path": "Plan/E25-Source-first-architecture-feasibility/E25-Task-2-Prove-source-to-visual-to-source-round-trip/E25-Task-2.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E25-T1"
+      ],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E13-T3",
+        "E25-T6",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E25-T6",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E25-T3",
+      "title": "Prove browser as layout oracle",
+      "path": "Plan/E25-Source-first-architecture-feasibility/E25-Task-3-Prove-browser-as-layout-oracle/E25-Task-3.md",
+      "kind": "engineering slice",
+      "prerequisites": [],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E1-T3",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E27-T9",
+        "E27-T10",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E29-T6",
+        "E29-T7",
+        "E30-T1",
+        "E30-T2",
+        "E30-T3",
+        "E30-T4",
+        "E30-T5",
+        "E30-T6",
+        "E30-T7",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E25-T4",
+      "title": "Prove collaboration semantics before schema lock",
+      "path": "Plan/E25-Source-first-architecture-feasibility/E25-Task-4-Prove-collaboration-semantics-before-schema-lock/E25-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E1-T3",
+        "E2-T3",
+        "E16-T1",
+        "E25-T6",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E27-T9",
+        "E27-T10",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E29-T6",
+        "E29-T7",
+        "E30-T1",
+        "E30-T2",
+        "E30-T3",
+        "E30-T4",
+        "E30-T5",
+        "E30-T6",
+        "E30-T7",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E25-T6",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E25-T5",
+      "title": "Define source and document identity protocol",
+      "path": "Plan/E25-Source-first-architecture-feasibility/E25-Task-5-Define-source-and-document-identity-protocol/E25-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E25-T1"
+      ],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E1-T3",
+        "E2-T2",
+        "E2-T3",
+        "E2-T4",
+        "E2-T5",
+        "E3-T2",
+        "E3-T3",
+        "E3-T4",
+        "E3-T5",
+        "E4-T1",
+        "E4-T2",
+        "E4-T3",
+        "E4-T4",
+        "E4-T5",
+        "E4-T6",
+        "E5-T1",
+        "E5-T2",
+        "E5-T3",
+        "E5-T4",
+        "E5-T5",
+        "E6-T1",
+        "E6-T2",
+        "E6-T3",
+        "E6-T4",
+        "E7-T1",
+        "E7-T2",
+        "E7-T3",
+        "E7-T4",
+        "E7-T5",
+        "E7-T6",
+        "E8-T1",
+        "E8-T2",
+        "E8-T3",
+        "E8-T4",
+        "E8-T5",
+        "E9-T1",
+        "E9-T2",
+        "E9-T3",
+        "E9-T4",
+        "E9-T5",
+        "E10-T1",
+        "E10-T2",
+        "E10-T3",
+        "E10-T4",
+        "E10-T5",
+        "E11-T1",
+        "E11-T2",
+        "E11-T3",
+        "E11-T4",
+        "E11-T5",
+        "E12-T1",
+        "E12-T2",
+        "E12-T3",
+        "E12-T4",
+        "E12-T5",
+        "E13-T2",
+        "E13-T3",
+        "E14-T1",
+        "E14-T2",
+        "E14-T3",
+        "E14-T4",
+        "E14-T5",
+        "E15-T1",
+        "E15-T2",
+        "E15-T3",
+        "E15-T4",
+        "E15-T5",
+        "E16-T2",
+        "E16-T3",
+        "E17-T1",
+        "E17-T2",
+        "E17-T3",
+        "E17-T4",
+        "E18-T1",
+        "E18-T2",
+        "E18-T3",
+        "E18-T4",
+        "E18-T5",
+        "E19-T1",
+        "E19-T2",
+        "E19-T3",
+        "E19-T4",
+        "E20-T1",
+        "E20-T2",
+        "E20-T3",
+        "E20-T4",
+        "E20-T5",
+        "E21-T1",
+        "E21-T2",
+        "E21-T3",
+        "E21-T4",
+        "E22-T1",
+        "E22-T2",
+        "E22-T3",
+        "E22-T4",
+        "E23-T1",
+        "E23-T2",
+        "E23-T3",
+        "E23-T4",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E25-T6",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E27-T9",
+        "E27-T10",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E29-T6",
+        "E29-T7",
+        "E30-T1",
+        "E30-T2",
+        "E30-T3",
+        "E30-T4",
+        "E30-T5",
+        "E30-T6",
+        "E30-T7",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E2-T2",
+        "E2-T3",
+        "E2-T4",
+        "E2-T5",
+        "E3-T2",
+        "E3-T3",
+        "E3-T4",
+        "E3-T5",
+        "E4-T1",
+        "E4-T2",
+        "E4-T3",
+        "E4-T4",
+        "E4-T5",
+        "E4-T6",
+        "E5-T1",
+        "E5-T2",
+        "E5-T3",
+        "E5-T4",
+        "E5-T5",
+        "E6-T1",
+        "E6-T2",
+        "E6-T3",
+        "E6-T4",
+        "E7-T1",
+        "E7-T2",
+        "E7-T3",
+        "E7-T4",
+        "E7-T5",
+        "E7-T6",
+        "E8-T1",
+        "E8-T2",
+        "E8-T3",
+        "E8-T4",
+        "E8-T5",
+        "E9-T1",
+        "E9-T2",
+        "E9-T3",
+        "E9-T4",
+        "E9-T5",
+        "E10-T1",
+        "E10-T2",
+        "E10-T3",
+        "E10-T4",
+        "E10-T5",
+        "E11-T1",
+        "E11-T2",
+        "E11-T3",
+        "E11-T4",
+        "E11-T5",
+        "E12-T1",
+        "E12-T2",
+        "E12-T3",
+        "E12-T4",
+        "E12-T5",
+        "E13-T2",
+        "E13-T3",
+        "E14-T1",
+        "E14-T2",
+        "E14-T3",
+        "E14-T4",
+        "E14-T5",
+        "E15-T1",
+        "E15-T2",
+        "E15-T3",
+        "E15-T4",
+        "E15-T5",
+        "E16-T2",
+        "E16-T3",
+        "E17-T1",
+        "E17-T2",
+        "E17-T3",
+        "E17-T4",
+        "E18-T1",
+        "E18-T2",
+        "E18-T3",
+        "E18-T4",
+        "E18-T5",
+        "E19-T1",
+        "E19-T2",
+        "E19-T3",
+        "E19-T4",
+        "E20-T1",
+        "E20-T2",
+        "E20-T3",
+        "E20-T4",
+        "E20-T5",
+        "E21-T1",
+        "E21-T2",
+        "E21-T3",
+        "E21-T4",
+        "E22-T1",
+        "E22-T2",
+        "E22-T3",
+        "E22-T4",
+        "E23-T1",
+        "E23-T2",
+        "E23-T3",
+        "E23-T4",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E25-T6",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E27-T9",
+        "E27-T10",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E29-T6",
+        "E29-T7",
+        "E30-T1",
+        "E30-T2",
+        "E30-T3",
+        "E30-T4",
+        "E30-T5",
+        "E30-T6",
+        "E30-T7",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E25-T6",
+      "title": "Prove concurrent source edits and canvas edits",
+      "path": "Plan/E25-Source-first-architecture-feasibility/E25-Task-6-Prove-concurrent-source-edits-and-canvas-edits/E25-Task-6.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E25-T1",
+        "E25-T2",
+        "E25-T4",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E13-T3",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E25-T7",
+      "title": "Define open-source governance charter",
+      "path": "Plan/E25-Source-first-architecture-feasibility/E25-Task-7-Define-open-source-governance-charter/E25-Task-7.md",
+      "kind": "engineering slice",
+      "prerequisites": [],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E1-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E25-T8",
+      "title": "Define sandbox threat model before preview",
+      "path": "Plan/E25-Source-first-architecture-feasibility/E25-Task-8-Define-sandbox-threat-model-before-preview/E25-Task-8.md",
+      "kind": "engineering slice",
+      "prerequisites": [],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E1-T3",
+        "E24-T1",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E27-T9",
+        "E27-T10",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E29-T6",
+        "E29-T7",
+        "E30-T1",
+        "E30-T2",
+        "E30-T3",
+        "E30-T4",
+        "E30-T5",
+        "E30-T6",
+        "E30-T7",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E25-T9",
+      "title": "Define local operational architecture and failure budgets",
+      "path": "Plan/E25-Source-first-architecture-feasibility/E25-Task-9-Define-local-operational-architecture-and-failure-budgets/E25-Task-9.md",
+      "kind": "engineering slice",
+      "prerequisites": [],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E26-T1",
+      "title": "Implement selection overlay coordinate mapping",
+      "path": "Plan/E26-Browser-native-layout-and-semantic-editing/E26-Task-1-Implement-selection-overlay-coordinate-mapping/E26-Task-1.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E3-T3",
+        "E26-T8",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E26-T8",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E26-T2",
+      "title": "Implement CSS box model inspector",
+      "path": "Plan/E26-Browser-native-layout-and-semantic-editing/E26-Task-2-Implement-CSS-box-model-inspector/E26-Task-2.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E6-T3",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E26-T3",
+      "title": "Implement flex editing controls",
+      "path": "Plan/E26-Browser-native-layout-and-semantic-editing/E26-Task-3-Implement-flex-editing-controls/E26-Task-3.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E26-T2",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E6-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E26-T4",
+      "title": "Implement grid editing controls",
+      "path": "Plan/E26-Browser-native-layout-and-semantic-editing/E26-Task-4-Implement-grid-editing-controls/E26-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E26-T2",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E6-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E26-T5",
+      "title": "Implement responsive and container query editing",
+      "path": "Plan/E26-Browser-native-layout-and-semantic-editing/E26-Task-5-Implement-responsive-and-container-query-editing/E26-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E26-T2",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E6-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E26-T6",
+      "title": "Implement typography fallback and measurement",
+      "path": "Plan/E26-Browser-native-layout-and-semantic-editing/E26-Task-6-Implement-typography-fallback-and-measurement/E26-Task-6.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E5-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E26-T7",
+      "title": "Implement accessible canvas semantics",
+      "path": "Plan/E26-Browser-native-layout-and-semantic-editing/E26-Task-7-Implement-accessible-canvas-semantics/E26-Task-7.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E14-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E26-T8",
+      "title": "Implement virtualized layers and scene culling",
+      "path": "Plan/E26-Browser-native-layout-and-semantic-editing/E26-Task-8-Implement-virtualized-layers-and-scene-culling/E26-Task-8.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E26-T1",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E3-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E27-T1",
+      "title": "Index TypeScript project and module graph",
+      "path": "Plan/E27-Component-source-library-integration/E27-Task-1-Index-TypeScript-project-and-module-graph/E27-Task-1.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E11-T3",
+        "E27-T2",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T9",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E27-T2",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T9",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E27-T2",
+      "title": "Parse component props and defaults",
+      "path": "Plan/E27-Component-source-library-integration/E27-Task-2-Parse-component-props-and-defaults/E27-Task-2.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E27-T1",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E9-T3",
+        "E27-T3",
+        "E27-T4",
+        "E27-T8",
+        "E27-T9",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E27-T3",
+        "E27-T4",
+        "E27-T8",
+        "E27-T9",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E27-T3",
+      "title": "Implement slots and children model",
+      "path": "Plan/E27-Component-source-library-integration/E27-Task-3-Implement-slots-and-children-model/E27-Task-3.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E27-T2",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E9-T3",
+        "E27-T4",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E27-T4",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E27-T4",
+      "title": "Implement variant and state previews",
+      "path": "Plan/E27-Component-source-library-integration/E27-Task-4-Implement-variant-and-state-previews/E27-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E27-T2",
+        "E27-T3",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E9-T3",
+        "E27-T8",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E27-T8",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E27-T5",
+      "title": "Support Tailwind static class editing",
+      "path": "Plan/E27-Component-source-library-integration/E27-Task-5-Support-Tailwind-static-class-editing/E27-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E27-T1",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E11-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E27-T6",
+      "title": "Support CSS Modules and scoped styles",
+      "path": "Plan/E27-Component-source-library-integration/E27-Task-6-Support-CSS-Modules-and-scoped-styles/E27-Task-6.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E27-T1",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E11-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E27-T7",
+      "title": "Support CSS variables and design token bindings",
+      "path": "Plan/E27-Component-source-library-integration/E27-Task-7-Support-CSS-variables-and-design-token-bindings/E27-Task-7.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E27-T1",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E11-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E27-T8",
+      "title": "Implement Storybook story ingestion",
+      "path": "Plan/E27-Component-source-library-integration/E27-Task-8-Implement-Storybook-story-ingestion/E27-Task-8.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E27-T2",
+        "E27-T4",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E11-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E27-T9",
+      "title": "Implement source patch transaction",
+      "path": "Plan/E27-Component-source-library-integration/E27-Task-9-Implement-source-patch-transaction/E27-Task-9.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E27-T1",
+        "E27-T2",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E12-T3",
+        "E27-T10",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E27-T10",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E27-T10",
+      "title": "Implement Git diff and worktree review",
+      "path": "Plan/E27-Component-source-library-integration/E27-Task-10-Implement-Git-diff-and-worktree-review/E27-Task-10.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E27-T9",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E28-T1",
+      "title": "Define replicated tree operation schema",
+      "path": "Plan/E28-Collaboration-and-source-reconciliation/E28-Task-1-Define-replicated-tree-operation-schema/E28-Task-1.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8",
+        "E25-T6"
+      ],
+      "dependants": [
+        "E8-T3",
+        "E16-T3",
+        "E28-T2",
+        "E28-T3",
+        "E28-T5",
+        "E28-T6",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E28-T2",
+        "E28-T3",
+        "E28-T5",
+        "E28-T6",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E28-T2",
+      "title": "Implement text collaboration semantics",
+      "path": "Plan/E28-Collaboration-and-source-reconciliation/E28-Task-2-Implement-text-collaboration-semantics/E28-Task-2.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E28-T1",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8",
+        "E25-T6"
+      ],
+      "dependants": [
+        "E8-T3",
+        "E16-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E28-T3",
+      "title": "Implement collaborative source revision binding",
+      "path": "Plan/E28-Collaboration-and-source-reconciliation/E28-Task-3-Implement-collaborative-source-revision-binding/E28-Task-3.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E28-T1",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8",
+        "E25-T6"
+      ],
+      "dependants": [
+        "E19-T3",
+        "E28-T4",
+        "E28-T8",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E28-T4",
+        "E28-T8",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E28-T4",
+      "title": "Implement conflict resolution UI and protocol",
+      "path": "Plan/E28-Collaboration-and-source-reconciliation/E28-Task-4-Implement-conflict-resolution-UI-and-protocol/E28-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E28-T3",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8",
+        "E25-T6"
+      ],
+      "dependants": [
+        "E19-T3",
+        "E28-T8",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E28-T8",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E28-T5",
+      "title": "Implement offline operation queue",
+      "path": "Plan/E28-Collaboration-and-source-reconciliation/E28-Task-5-Implement-offline-operation-queue/E28-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E28-T1",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8",
+        "E25-T6"
+      ],
+      "dependants": [
+        "E17-T3",
+        "E28-T6",
+        "E28-T8",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E28-T6",
+        "E28-T8",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E28-T6",
+      "title": "Implement snapshot compaction and causal watermark",
+      "path": "Plan/E28-Collaboration-and-source-reconciliation/E28-Task-6-Implement-snapshot-compaction-and-causal-watermark/E28-Task-6.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E28-T1",
+        "E28-T5",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8",
+        "E25-T6"
+      ],
+      "dependants": [
+        "E16-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E28-T7",
+      "title": "Implement presence as ephemeral data",
+      "path": "Plan/E28-Collaboration-and-source-reconciliation/E28-Task-7-Implement-presence-as-ephemeral-data/E28-Task-7.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8",
+        "E25-T6"
+      ],
+      "dependants": [
+        "E17-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E28-T8",
+      "title": "Implement shared code review and branch merge",
+      "path": "Plan/E28-Collaboration-and-source-reconciliation/E28-Task-8-Implement-shared-code-review-and-branch-merge/E28-Task-8.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8",
+        "E25-T6"
+      ],
+      "dependants": [
+        "E19-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E29-T1",
+      "title": "Implement token format and alias validation",
+      "path": "Plan/E29-Design-systems-and-fully-open-extensions/E29-Task-1-Implement-token-format-and-alias-validation/E29-Task-1.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E18-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E10-T3",
+        "E29-T2",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E29-T2",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E29-T2",
+      "title": "Implement component library version contracts",
+      "path": "Plan/E29-Design-systems-and-fully-open-extensions/E29-Task-2-Implement-component-library-version-contracts/E29-Task-2.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E29-T1",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E18-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E10-T3",
+        "E29-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E29-T3",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E29-T3",
+      "title": "Implement variant override and migration engine",
+      "path": "Plan/E29-Design-systems-and-fully-open-extensions/E29-Task-3-Implement-variant-override-and-migration-engine/E29-Task-3.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E29-T2",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E18-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E10-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E29-T4",
+      "title": "Implement plugin permission manifest",
+      "path": "Plan/E29-Design-systems-and-fully-open-extensions/E29-Task-4-Implement-plugin-permission-manifest/E29-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E18-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E21-T3",
+        "E29-T5",
+        "E29-T6",
+        "E29-T7",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E29-T5",
+        "E29-T6",
+        "E29-T7",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E29-T5",
+      "title": "Implement isolated plugin worker boundary",
+      "path": "Plan/E29-Design-systems-and-fully-open-extensions/E29-Task-5-Implement-isolated-plugin-worker-boundary/E29-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E29-T4",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E18-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E21-T3",
+        "E29-T6",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E29-T6",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E29-T6",
+      "title": "Implement extension registry offline workflow",
+      "path": "Plan/E29-Design-systems-and-fully-open-extensions/E29-Task-6-Implement-extension-registry-offline-workflow/E29-Task-6.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E29-T4",
+        "E29-T5",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E18-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E21-T3",
+        "E29-T7",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E29-T7",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E29-T7",
+      "title": "Verify feature parity and license inventory",
+      "path": "Plan/E29-Design-systems-and-fully-open-extensions/E29-Task-7-Verify-feature-parity-and-license-inventory/E29-Task-7.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E29-T4",
+        "E29-T6",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E18-T1",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E30-T1",
+      "title": "Build source preservation corpus",
+      "path": "Plan/E30-Interchange-fidelity-and-CPU-qualification/E30-Task-1-Build-source-preservation-corpus/E30-Task-1.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E1-T3",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E30-T4",
+        "E30-T6",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E30-T4",
+        "E30-T6",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E30-T2",
+      "title": "Build browser geometry and screenshot oracle",
+      "path": "Plan/E30-Interchange-fidelity-and-CPU-qualification/E30-Task-2-Build-browser-geometry-and-screenshot-oracle/E30-Task-2.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E1-T3",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E30-T5",
+        "E30-T6",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E30-T5",
+        "E30-T6",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E30-T3",
+      "title": "Implement SVG import safety and loss report",
+      "path": "Plan/E30-Interchange-fidelity-and-CPU-qualification/E30-Task-3-Implement-SVG-import-safety-and-loss-report/E30-Task-3.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E1-T3",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E22-T3",
+        "E30-T4",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E30-T4",
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E30-T4",
+      "title": "Implement export determinism and artifact review",
+      "path": "Plan/E30-Interchange-fidelity-and-CPU-qualification/E30-Task-4-Implement-export-determinism-and-artifact-review/E30-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E30-T1",
+        "E30-T3",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E1-T3",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E22-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E30-T5",
+      "title": "Benchmark 100000-node CPU document",
+      "path": "Plan/E30-Interchange-fidelity-and-CPU-qualification/E30-Task-5-Benchmark-100000-node-CPU-document/E30-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E30-T2",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E1-T3",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E23-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E30-T6",
+      "title": "Benchmark simultaneous collaboration and source edits",
+      "path": "Plan/E30-Interchange-fidelity-and-CPU-qualification/E30-Task-6-Benchmark-simultaneous-collaboration-and-source-edits/E30-Task-6.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E30-T1",
+        "E30-T2",
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E1-T3",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E23-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E30-T7",
+      "title": "Verify local self-host operations",
+      "path": "Plan/E30-Interchange-fidelity-and-CPU-qualification/E30-Task-7-Verify-local-self-host-operations/E30-Task-7.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T1",
+        "E25-T1",
+        "E25-T5"
+      ],
+      "integrationPrerequisites": [
+        "E1-T3",
+        "E25-T3",
+        "E25-T4",
+        "E25-T8"
+      ],
+      "dependants": [
+        "E24-T3",
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E31-T1",
+      "title": "Run full design-to-code collaboration journey",
+      "path": "Plan/E31-Production-ready-local-release/E31-Task-1-Run-full-design-to-code-collaboration-journey/E31-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E1-T2",
+        "E1-T3",
+        "E2-T1",
+        "E2-T2",
+        "E2-T3",
+        "E2-T4",
+        "E2-T5",
+        "E3-T1",
+        "E3-T2",
+        "E3-T3",
+        "E3-T4",
+        "E3-T5",
+        "E4-T1",
+        "E4-T2",
+        "E4-T3",
+        "E4-T4",
+        "E4-T5",
+        "E4-T6",
+        "E5-T1",
+        "E5-T2",
+        "E5-T3",
+        "E5-T4",
+        "E5-T5",
+        "E6-T1",
+        "E6-T2",
+        "E6-T3",
+        "E6-T4",
+        "E7-T1",
+        "E7-T2",
+        "E7-T3",
+        "E7-T4",
+        "E7-T5",
+        "E7-T6",
+        "E8-T1",
+        "E8-T2",
+        "E8-T3",
+        "E8-T4",
+        "E8-T5",
+        "E9-T1",
+        "E9-T2",
+        "E9-T3",
+        "E9-T4",
+        "E9-T5",
+        "E10-T1",
+        "E10-T2",
+        "E10-T3",
+        "E10-T4",
+        "E10-T5",
+        "E11-T1",
+        "E11-T2",
+        "E11-T3",
+        "E11-T4",
+        "E11-T5",
+        "E12-T1",
+        "E12-T2",
+        "E12-T3",
+        "E12-T4",
+        "E12-T5",
+        "E13-T1",
+        "E13-T2",
+        "E13-T3",
+        "E14-T1",
+        "E14-T2",
+        "E14-T3",
+        "E14-T4",
+        "E14-T5",
+        "E15-T1",
+        "E15-T2",
+        "E15-T3",
+        "E15-T4",
+        "E15-T5",
+        "E16-T1",
+        "E16-T2",
+        "E16-T3",
+        "E17-T1",
+        "E17-T2",
+        "E17-T3",
+        "E17-T4",
+        "E18-T1",
+        "E18-T2",
+        "E18-T3",
+        "E18-T4",
+        "E18-T5",
+        "E19-T1",
+        "E19-T2",
+        "E19-T3",
+        "E19-T4",
+        "E20-T1",
+        "E20-T2",
+        "E20-T3",
+        "E20-T4",
+        "E20-T5",
+        "E21-T1",
+        "E21-T2",
+        "E21-T3",
+        "E21-T4",
+        "E22-T1",
+        "E22-T2",
+        "E22-T3",
+        "E22-T4",
+        "E23-T1",
+        "E23-T2",
+        "E23-T3",
+        "E23-T4",
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E25-T1",
+        "E25-T2",
+        "E25-T3",
+        "E25-T4",
+        "E25-T5",
+        "E25-T6",
+        "E25-T7",
+        "E25-T8",
+        "E25-T9",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E27-T9",
+        "E27-T10",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E29-T6",
+        "E29-T7",
+        "E30-T1",
+        "E30-T2",
+        "E30-T3",
+        "E30-T4",
+        "E30-T5",
+        "E30-T6",
+        "E30-T7"
+      ],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E31-T2"
+      ],
+      "startDependants": [
+        "E31-T2"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E31-T2",
+      "title": "Freeze support and quality gates",
+      "path": "Plan/E31-Production-ready-local-release/E31-Task-2-Freeze-support-and-quality-gates/E31-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E31-T1"
+      ],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E31-T3"
+      ],
+      "startDependants": [
+        "E31-T3"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E31-T3",
+      "title": "Prepare install and operational handoff",
+      "path": "Plan/E31-Production-ready-local-release/E31-Task-3-Prepare-install-and-operational-handoff/E31-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E31-T2"
+      ],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E32-T1"
+      ],
+      "startDependants": [
+        "E32-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E32-T1",
+      "title": "Choose hosting and data architecture",
+      "path": "Plan/E32-Hosting-and-production-deployment/E32-Task-1-Choose-hosting-and-data-architecture/E32-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E31-T3"
+      ],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E32-T2"
+      ],
+      "startDependants": [
+        "E32-T2"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E32-T2",
+      "title": "Provision staging and rehearse migration",
+      "path": "Plan/E32-Hosting-and-production-deployment/E32-Task-2-Provision-staging-and-rehearse-migration/E32-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E32-T1"
+      ],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E32-T3"
+      ],
+      "startDependants": [
+        "E32-T3"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E32-T3",
+      "title": "Deploy production and launch",
+      "path": "Plan/E32-Hosting-and-production-deployment/E32-Task-3-Deploy-production-and-launch/E32-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E32-T2"
+      ],
+      "integrationPrerequisites": [],
+      "dependants": [],
+      "startDependants": [],
+      "related": [],
+      "status": "not-started"
+    }
+  ]
+}
